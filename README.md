@@ -16,6 +16,8 @@ awesome remote mcp servers
 | [https://mcp.llmtxt.dev/sse](https://mcp.llmtxt.dev/sse) | SSE endpoint for an MCP service, enabling real-time text-based interactions or data analysis for AI applications via language model text processing. | [https://llmtxt.dev/](https://llmtxt.dev/) |
 | [https://gitmcp.io/docs](https://gitmcp.io/docs) | Documentation for GitMCP, an open-source remote MCP server connecting AI tools to GitHub repositories for accurate code and documentation access. | [https://gitmcp.io/](https://gitmcp.io/) |
 | [https://rag-mcp-2.whatsmcp.workers.dev/sse](https://rag-mcp-2.whatsmcp.workers.dev/sse) | SSE endpoint for a RAG-based MCP service on Cloudflare Workers, enhancing AI-driven data retrieval and conversational capabilities through retrieval-augmented generation. | [https://rag-mcp-2.whatsmcp.workers.dev/](https://rag-mcp-2.whatsmcp.workers.dev/) |
+| [https://mcp.getstorra.com/brands?src=weekend-project-space-awesome-remote-mcp](https://mcp.getstorra.com/brands?src=weekend-project-space-awesome-remote-mcp) | Storra for Brands: Find real charity stories a brand could fund as a cause-marketing campaign. Read-only, no sign-in. | [https://getstorra.com/](https://getstorra.com/) |
+| [https://mcp.getstorra.com/creators?src=weekend-project-space-awesome-remote-mcp](https://mcp.getstorra.com/creators?src=weekend-project-space-awesome-remote-mcp) | Storra for Creators: Find real charity stories a creator could make content about, with the brief. Read-only, no sign-in. | [https://getstorra.com/](https://getstorra.com/) |
 
 ## use
 
